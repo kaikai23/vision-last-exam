@@ -1,0 +1,269 @@
+{
+  "seed": 20261229,
+  "chronological_order": [
+    "inspection_b",
+    "inspection_d",
+    "inspection_a",
+    "inspection_c"
+  ],
+  "inspections": {
+    "inspection_a": {
+      "canonical_name": "E3_sol2407",
+      "chronological_rank": 3,
+      "sol": "2407",
+      "pds_volume": "MSLMHL_0022",
+      "pose": "overhead",
+      "increasing_grouser_cycle": [
+        1,
+        5,
+        3,
+        4,
+        2
+      ],
+      "broken_grousers": [
+        10,
+        12
+      ],
+      "views": {
+        "view_1.jpg": {
+          "source_file": "E3_2407_4_2407MH0007700010900395E01_DRCX.jpg",
+          "source_frame_idx": 4,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 384161
+        },
+        "view_2.jpg": {
+          "source_file": "E3_2407_0_2407MH0007700010900379E01_DRCX.jpg",
+          "source_frame_idx": 0,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 342684
+        },
+        "view_3.jpg": {
+          "source_file": "E3_2407_2_2407MH0007700010900387E01_DRCX.jpg",
+          "source_frame_idx": 2,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 349082
+        },
+        "view_4.jpg": {
+          "source_file": "E3_2407_1_2407MH0007700010900383E01_DRCX.jpg",
+          "source_frame_idx": 1,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 342686
+        },
+        "view_5.jpg": {
+          "source_file": "E3_2407_3_2407MH0007700010900391E01_DRCX.jpg",
+          "source_frame_idx": 3,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 351991
+        }
+      }
+    },
+    "inspection_b": {
+      "canonical_name": "E1_sol1591",
+      "chronological_rank": 1,
+      "sol": "1591",
+      "pds_volume": "MSLMHL_0015",
+      "pose": "underbelly",
+      "increasing_grouser_cycle": [
+        1,
+        5,
+        3,
+        4,
+        2
+      ],
+      "broken_grousers": [],
+      "views": {
+        "view_1.jpg": {
+          "source_file": "E1_1591_1_1591MH0002640000601682E01_DRCX.jpg",
+          "source_frame_idx": 1,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 347736
+        },
+        "view_2.jpg": {
+          "source_file": "E1_1591_2_1591MH0002640000601686E01_DRCX.jpg",
+          "source_frame_idx": 2,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 339462
+        },
+        "view_3.jpg": {
+          "source_file": "E1_1591_4_1591MH0002640000601694E01_DRCX.jpg",
+          "source_frame_idx": 4,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 327730
+        },
+        "view_4.jpg": {
+          "source_file": "E1_1591_3_1591MH0002640000601690E01_DRCX.jpg",
+          "source_frame_idx": 3,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 327222
+        },
+        "view_5.jpg": {
+          "source_file": "E1_1591_0_1591MH0002640000601678E01_DRCX.jpg",
+          "source_frame_idx": 0,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 381506
+        }
+      }
+    },
+    "inspection_c": {
+      "canonical_name": "E4_sol3079",
+      "chronological_rank": 4,
+      "sol": "3078-3079",
+      "pds_volume": "MSLMHL_0028",
+      "pose": "overhead",
+      "increasing_grouser_cycle": [
+        1,
+        5,
+        2,
+        4,
+        3
+      ],
+      "broken_grousers": [
+        10,
+        11,
+        12
+      ],
+      "views": {
+        "view_1.jpg": {
+          "source_file": "E4_3079_4_3079MH0007700011101442E01_DRCX.jpg",
+          "source_frame_idx": 4,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 348521
+        },
+        "view_2.jpg": {
+          "source_file": "E4_3079_1_3079MH0007700011101430E01_DRCX.jpg",
+          "source_frame_idx": 1,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 399956
+        },
+        "view_3.jpg": {
+          "source_file": "E4_3079_3_3079MH0007700011101438E01_DRCX.jpg",
+          "source_frame_idx": 3,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 357951
+        },
+        "view_4.jpg": {
+          "source_file": "E4_3079_2_3079MH0007700011101434E01_DRCX.jpg",
+          "source_frame_idx": 2,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 377245
+        },
+        "view_5.jpg": {
+          "source_file": "E4_3079_0_3078MH0007700011101374E01_DRCX.jpg",
+          "source_frame_idx": 0,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 341109
+        }
+      }
+    },
+    "inspection_d": {
+      "canonical_name": "E2_sol1641",
+      "chronological_rank": 2,
+      "sol": "1641",
+      "pds_volume": "MSLMHL_0015",
+      "pose": "underbelly",
+      "increasing_grouser_cycle": [
+        1,
+        2,
+        4,
+        5,
+        3
+      ],
+      "broken_grousers": [
+        10,
+        12
+      ],
+      "views": {
+        "view_1.jpg": {
+          "source_file": "E2_1641_2_1641MH0002640000602978E01_DRCX.jpg",
+          "source_frame_idx": 2,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 234661
+        },
+        "view_2.jpg": {
+          "source_file": "E2_1641_1_1641MH0002640000602974E01_DRCX.jpg",
+          "source_frame_idx": 1,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 242251
+        },
+        "view_3.jpg": {
+          "source_file": "E2_1641_3_1641MH0002640000602982E01_DRCX.jpg",
+          "source_frame_idx": 3,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 234712
+        },
+        "view_4.jpg": {
+          "source_file": "E2_1641_0_1641MH0002640000602970E01_DRCX.jpg",
+          "source_frame_idx": 0,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 243330
+        },
+        "view_5.jpg": {
+          "source_file": "E2_1641_4_1641MH0002640000602986E01_DRCX.jpg",
+          "source_frame_idx": 4,
+          "size": [
+            1632,
+            1200
+          ],
+          "bytes": 237274
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "reward": 0,
+  "schema_valid": true,
+  "errors": [],
+  "chronological_order_exact": true,
+  "cycles_correct": 4,
+  "cycles_total": 4,
+  "cycle_details": {
+    "inspection_a": true,
+    "inspection_b": true,
+    "inspection_c": true,
+    "inspection_d": true
+  },
+  "broken_grousers_correct": 3,
+  "broken_grousers_total": 4,
+  "broken_details": {
+    "inspection_a": true,
+    "inspection_b": true,
+    "inspection_c": false,
+    "inspection_d": true
+  },
+  "total_components_correct": 8,
+  "total_components": 9
+}

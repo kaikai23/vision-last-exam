@@ -1,0 +1,19 @@
+Source Data Notice — trans-grouser-fracture-001
+=================================================
+
+All 20 wheel inspection photographs in `environment/assets/` are unmodified pixel
+re-encodings (EXIF/PDS headers stripped) of NASA Mars Science Laboratory (MSL)
+Mars Hand Lens Imager (MAHLI) Reduced Data Record (RDR) DRCX images archived on
+the NASA Planetary Data System (PDS) Imaging Node:
+
+- Volumes: `MSLMHL_0015`, `MSLMHL_0022`, `MSLMHL_0028`
+- URL base: https://planetarydata.jpl.nasa.gov/img/data/msl/
+- Credit: NASA/JPL-Caltech/MSSS
+- License: Public Domain (U.S. Government Work / NASA Media Usage Guidelines)
+
+Independent engineering ground truth for wheel inspection timing, wheel drive
+encounters, and structural grouser fracture onset on the Left-Middle (LM) wheel:
+- A. Rankin, M. Maimone, J. Biesiadecki, N. Patel, D. Levine, and O. Toupet,
+  "Mars Curiosity Rover Wheel Wear: Operational Experience After 26 km of Driving,"
+  IEEE Aerospace Conference, 2022 (JPL Technical Report Server: https://trs.jpl.nasa.gov/handle/2014/56224).
+- NASA PDS `.LBL` engineering telemetry (`START_TIME`, `ROVER_MOTION_COUNTER`).
