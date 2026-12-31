@@ -29,7 +29,7 @@ All 27 fragments must pass for full credit (`reward = 1`).
 
 ## Output Format
 
-Write a single JSON file to `/workspace/answer.json` with top-level keys `"panel_a"` and `"panel_b"`, containing entries for all 16 non-anchor fragments `"a_02"`..`"a_17"` and all 11 non-anchor fragments `"b_02"`..`"b_12"` (the truncated entries below illustrate the schema format only):
+Write a single JSON file to `/workspace/answer.json` with exact top-level keys `"panel_a"` and `"panel_b"` (extra or duplicate keys are rejected), containing entries for all 16 non-anchor fragments `"a_02"`..`"a_17"` and all 11 non-anchor fragments `"b_02"`..`"b_12"`. Every pose value (`angle_deg`, `dx`, `dy`) must be a finite JSON number (no `NaN`/`Infinity` or booleans) satisfying `0.0 <= angle_deg < 360.0` and `|dx|, |dy| <= 1e6` (the truncated entries below illustrate the schema format only):
 
 ```json
 {
