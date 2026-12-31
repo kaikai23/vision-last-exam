@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-mitotic-figure-001"
+version = "0.1.0"
+description = "Detect and localize unanimous multi-pathologist consensus mitotic figures against hard apoptotic and pyknotic look-alikes with unknown per-field counts (0-6, including a negative control) across six 40x H&E comparative multi-species oncology histopathology fields"
+keywords = ["vle", "real", "D03", "life-sciences", "micro-perception", "histopathology", "microscopy", "mitosis"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "GitHub / Figshare / Zenodo"
+source_id = "DeepMicroscopy/MIDOGpp & MIDOG 2022 (056.png, 311.tiff, 209.tiff, 331.tiff, 406.tiff, 444.tiff)"
+source_license = "CC0-1.0 / CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 6
+image_resolution = "2048x2048"
+reward_rule = "All 6/6 histopathology fields pass simultaneously: exact per-field mitotic figure count match (0 FP, 0 FN; including 0 on negative control) and 1-to-1 localization within <= 25.0 px (~6.25 um) of unanimous consensus centroids."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

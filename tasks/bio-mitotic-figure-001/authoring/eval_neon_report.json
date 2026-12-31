@@ -1,0 +1,81 @@
+{
+  "reward": 0,
+  "schema_valid": true,
+  "errors": [],
+  "tolerance_px": 25.0,
+  "fields_passed": 2,
+  "fields_total": 6,
+  "total_tp": 8,
+  "total_fp": 4,
+  "total_fn": 5,
+  "total_gt": 13,
+  "fields": {
+    "field_a": {
+      "passed": false,
+      "pred_count": 4,
+      "gt_count": 2,
+      "tp": 2,
+      "fp": 2,
+      "fn": 0,
+      "matched_dists_px": [
+        5.1,
+        1.41
+      ]
+    },
+    "field_b": {
+      "passed": true,
+      "pred_count": 1,
+      "gt_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "matched_dists_px": [
+        1.0
+      ]
+    },
+    "field_c": {
+      "passed": true,
+      "pred_count": 0,
+      "gt_count": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "matched_dists_px": []
+    },
+    "field_d": {
+      "passed": false,
+      "pred_count": 3,
+      "gt_count": 4,
+      "tp": 2,
+      "fp": 1,
+      "fn": 2,
+      "matched_dists_px": [
+        3.16,
+        4.12
+      ]
+    },
+    "field_e": {
+      "passed": false,
+      "pred_count": 3,
+      "gt_count": 2,
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "matched_dists_px": [
+        1.0,
+        1.0
+      ]
+    },
+    "field_f": {
+      "passed": false,
+      "pred_count": 1,
+      "gt_count": 4,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "matched_dists_px": [
+        1.0
+      ]
+    }
+  }
+}

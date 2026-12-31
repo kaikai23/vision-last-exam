@@ -1,0 +1,92 @@
+[
+  {
+    "field_id": "field_a",
+    "source_slide": "056.png",
+    "crop_xy": [
+      1536,
+      1792,
+      3584,
+      3840
+    ],
+    "tumor_lineage": "Human Breast Carcinoma (Hamamatsu S360, UMC Utrecht)",
+    "n_mitoses": 2,
+    "n_hard_lookalikes": 17,
+    "n_disputed": 0,
+    "size_mb": 1.99
+  },
+  {
+    "field_id": "field_b",
+    "source_slide": "311.tiff",
+    "crop_xy": [
+      128,
+      0,
+      2176,
+      2048
+    ],
+    "tumor_lineage": "Canine Cutaneous Mast Cell Tumor (Aperio CS2, FU Berlin)",
+    "n_mitoses": 1,
+    "n_hard_lookalikes": 8,
+    "n_disputed": 0,
+    "size_mb": 2.65
+  },
+  {
+    "field_id": "field_c",
+    "source_slide": "209.tiff",
+    "crop_xy": [
+      4480,
+      896,
+      6528,
+      2944
+    ],
+    "tumor_lineage": "Canine Lung Carcinoma (3D Histech, VMU Vienna)",
+    "n_mitoses": 0,
+    "n_hard_lookalikes": 9,
+    "n_disputed": 0,
+    "size_mb": 2.55
+  },
+  {
+    "field_id": "field_d",
+    "source_slide": "331.tiff",
+    "crop_xy": [
+      4352,
+      640,
+      6400,
+      2688
+    ],
+    "tumor_lineage": "Canine Cutaneous Mast Cell Tumor (Aperio CS2, FU Berlin)",
+    "n_mitoses": 4,
+    "n_hard_lookalikes": 8,
+    "n_disputed": 0,
+    "size_mb": 2.61
+  },
+  {
+    "field_id": "field_e",
+    "source_slide": "406.tiff",
+    "crop_xy": [
+      3712,
+      1920,
+      5760,
+      3968
+    ],
+    "tumor_lineage": "Canine Soft Tissue Sarcoma (3D Histech, AMC New York)",
+    "n_mitoses": 2,
+    "n_hard_lookalikes": 9,
+    "n_disputed": 0,
+    "size_mb": 3.12
+  },
+  {
+    "field_id": "field_f",
+    "source_slide": "444.tiff",
+    "crop_xy": [
+      2688,
+      1920,
+      4736,
+      3968
+    ],
+    "tumor_lineage": "Canine Soft Tissue Sarcoma (3D Histech, AMC New York)",
+    "n_mitoses": 4,
+    "n_hard_lookalikes": 8,
+    "n_disputed": 0,
+    "size_mb": 3.06
+  }
+]

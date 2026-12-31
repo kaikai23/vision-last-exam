@@ -1,0 +1,38 @@
+[
+  {
+    "method": "HE_deconv_DoG_z3.5",
+    "reward": 0,
+    "fields_passed": 0,
+    "tp": 4,
+    "gt": 13,
+    "fp": 86,
+    "fn": 9
+  },
+  {
+    "method": "HE_deconv_DoG_z4.0",
+    "reward": 0,
+    "fields_passed": 0,
+    "tp": 4,
+    "gt": 13,
+    "fp": 86,
+    "fn": 9
+  },
+  {
+    "method": "HE_deconv_DoG_z4.5",
+    "reward": 0,
+    "fields_passed": 0,
+    "tp": 4,
+    "gt": 13,
+    "fp": 76,
+    "fn": 9
+  },
+  {
+    "method": "HE_deconv_DoG_z5.0",
+    "reward": 0,
+    "fields_passed": 0,
+    "tp": 4,
+    "gt": 13,
+    "fp": 71,
+    "fn": 9
+  }
+]

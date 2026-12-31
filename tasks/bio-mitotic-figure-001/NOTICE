@@ -1,0 +1,7 @@
+This task derives 40x brightfield H&E histopathology image crops and unanimous multi-pathologist consensus mitotic figure annotations from the MIDOG++ / MIDOG 2022 datasets:
+
+- Dataset: MIDOG++: A Comprehensive Multi-Domain Dataset for Mitotic Figure Detection (slides 056, 209, 311, 331, 406, 444 across UMC Utrecht, VMU Vienna, FU Berlin, and AMC New York)
+- Authors: Marc Aubreville, Frauke Wilm, Nikolas Stathonikos, Katharina Breininger, Taryn A. Donovan, Samir Jabari, Mitko Veta, Jonathan Ganz, Jonas Ammeling, Paul J. van Diest, Robert Klopfleisch, and Christof Bertram (Scientific Data 10, 484, 2023; https://doi.org/10.1038/s41597-023-02327-4)
+- Source: https://github.com/DeepMicroscopy/MIDOGpp (CC0 1.0) and MICCAI MIDOG 2022 Training Data on Zenodo https://doi.org/10.5281/zenodo.6547151 (CC BY 4.0)
+- License: CC0 1.0 Universal Public Domain Dedication (https://creativecommons.org/publicdomain/zero/1.0/) / CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- Modifications: Extracted six 2048x2048 high-quality JPEG (Q=95, 4:4:4) regions of interest containing exclusively unanimous-consensus mitotic figures and unanimous pathologist-rejected hard look-alikes (zero disputed annotations).

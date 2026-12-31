@@ -1,0 +1,100 @@
+{
+  "control_type": "blinded_4afc_3_same_slide_hard_lookalike_distractors",
+  "model": "gpt-6.3-astra (xhigh)",
+  "correct": 13,
+  "total": 13,
+  "accuracy": 1.0,
+  "trials": {
+    "trial_01": {
+      "field": "field_a",
+      "gt_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_02": {
+      "field": "field_a",
+      "gt_idx": 2,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_03": {
+      "field": "field_b",
+      "gt_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_04": {
+      "field": "field_d",
+      "gt_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_05": {
+      "field": "field_d",
+      "gt_idx": 2,
+      "gt": "D",
+      "pred": "D",
+      "correct": true
+    },
+    "trial_06": {
+      "field": "field_d",
+      "gt_idx": 3,
+      "gt": "C",
+      "pred": "C",
+      "correct": true
+    },
+    "trial_07": {
+      "field": "field_d",
+      "gt_idx": 4,
+      "gt": "D",
+      "pred": "D",
+      "correct": true
+    },
+    "trial_08": {
+      "field": "field_e",
+      "gt_idx": 1,
+      "gt": "C",
+      "pred": "C",
+      "correct": true
+    },
+    "trial_09": {
+      "field": "field_e",
+      "gt_idx": 2,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_10": {
+      "field": "field_f",
+      "gt_idx": 1,
+      "gt": "B",
+      "pred": "B",
+      "correct": true
+    },
+    "trial_11": {
+      "field": "field_f",
+      "gt_idx": 2,
+      "gt": "B",
+      "pred": "B",
+      "correct": true
+    },
+    "trial_12": {
+      "field": "field_f",
+      "gt_idx": 3,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_13": {
+      "field": "field_f",
+      "gt_idx": 4,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    }
+  }
+}
