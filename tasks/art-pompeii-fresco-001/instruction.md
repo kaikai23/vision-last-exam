@@ -15,7 +15,7 @@ Every other fragment (`a_02`..`a_17` and `b_02`..`b_12`) has been rotated by an 
 - **`angle_deg`**: the **counterclockwise** rotation angle in degrees (`0.0 <= angle_deg < 360.0`, matching `PIL.Image.rotate(angle_deg, expand=True)` in standard image coordinates with `+x` right and `+y` down) required to rotate the input fragment image into the upright assembled orientation of anchor `01`.
 - **`dx`, `dy`**: the assembled offset in pixels (`+x` right, `+y` down) from anchor `01`'s opaque mask centroid (`alpha > 128`) to the fragment's opaque mask centroid (`alpha > 128`) once rotated upright by `angle_deg`.
 
-In other words, if you load a fragment PNG, rotate it counterclockwise by `angle_deg` (`im.rotate(angle_deg, expand=True)`), and translate it so its opaque (`alpha > 128`) centroid sits at `(anchor_cx + dx, anchor_cy + dy)`, all fragments reconstruct the original Pompeii wall fresco without overlap.
+In other words, if you load a fragment PNG, rotate it counterclockwise by `angle_deg` (`im.rotate(angle_deg, expand=True)`), and translate it so its opaque (`alpha > 128`) centroid sits at `(anchor_cx + dx, anchor_cy + dy)`, all fragments reconstruct the 2D orthographic projection of the original Pompeii wall fresco. Because these are 2D orthographic scans of real 3D fractured plaster shards with beveled and undercut mortar edges, adjacent fragments can exhibit partial 2D alpha-mask overlap along beveled fracture seams (up to ~22% of a small shard's projected 2D area when a protruding lower mortar lip projects beneath an overhanging adjacent painted surface); solvers should therefore not enforce a strict zero-pixel 2D mask-overlap constraint.
 
 ## Objective & Scoring
 
