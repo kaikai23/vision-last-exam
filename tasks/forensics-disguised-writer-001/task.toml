@@ -3,8 +3,8 @@ artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
 [task]
 name="vle/forensics-disguised-writer-001"
 version="0.1.0"
-description="Attribute deliberately disguised and cross-case all-uppercase handwriting passages to known writers"
-keywords=["vle","real","D12","forensics","micro-perception"]
+description="Forensic attribution of eight deliberately disguised handwriting passages to known writers using natural cursive, spontaneous free-text, and block-capital reference exemplars"
+keywords=["vle","real","D12","forensics","micro-perception","handwriting","disguise"]
 [metadata]
 benchmark="Vision's Last Exam (VLE)"
 domain="D12 Forensics & Authentication"
@@ -17,7 +17,7 @@ face_policy="strict_zero_face"
 audio_removed=true
 image_count=32
 image_resolution="1440x1152"
-reward_rule="Exact match on both 8-way bijections (disguised_to_writer and uppercase_to_writer; all 16 attributions exact)."
+reward_rule="Exact 1-to-1 bijection match across all 8 deliberately disguised passages (disguised_1..disguised_8 -> writer_1..writer_8; random guess 1/8! = 0.00248%)."
 [agent]
 timeout_sec=7200
 [environment]

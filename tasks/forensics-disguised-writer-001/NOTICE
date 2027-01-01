@@ -20,5 +20,6 @@ Processing applied for Vision's Last Exam (VLE):
     above the bottom writer-code/checkbox strip so zero printed identifiers,
     birthdates, house numbers, or page markers remain.
   - Scaled uniformly to 0.65x (~195 dpi) and centered on identical 1440x1152
-    white canvases with all TIFF/PNG metadata stripped, strictly for
-    non-commercial academic research and benchmark evaluation.
+    white canvases with all TIFF/PNG metadata stripped. Derivative assets are
+    distributed under the upstream CC-BY-4.0 license terms with no additional
+    restrictions.

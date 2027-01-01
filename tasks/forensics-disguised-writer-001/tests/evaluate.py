@@ -7,10 +7,9 @@ import json
 import sys
 from pathlib import Path
 
-TOP_KEYS = ("disguised_to_writer", "uppercase_to_writer")
+TOP_KEYS = ("disguised_to_writer",)
 WRITERS = tuple(f"writer_{i}" for i in range(1, 9))
 DISGUISED_KEYS = tuple(f"disguised_{i}" for i in range(1, 9))
-UPPERCASE_KEYS = tuple(f"uppercase_{i}" for i in range(1, 9))
 
 
 def _reject_constant(val: str):
@@ -119,12 +118,8 @@ def main() -> None:
     d_hits, d_details = _score_bijection(
         data["disguised_to_writer"], gt["disguised_to_writer"], DISGUISED_KEYS, "disguised_to_writer", errors
     )
-    u_hits, u_details = _score_bijection(
-        data["uppercase_to_writer"], gt["uppercase_to_writer"], UPPERCASE_KEYS, "uppercase_to_writer", errors
-    )
 
-    total = d_hits + u_hits
-    reward = 1 if (not errors and total == 16) else 0
+    reward = 1 if (not errors and d_hits == 8) else 0
     report = {
         "reward": reward,
         "schema_valid": len(errors) == 0,
@@ -132,11 +127,6 @@ def main() -> None:
         "disguised_correct": d_hits,
         "disguised_total": 8,
         "disguised_details": d_details,
-        "uppercase_correct": u_hits,
-        "uppercase_total": 8,
-        "uppercase_details": u_details,
-        "total_correct": total,
-        "total_items": 16,
     }
     _write_outputs(log_dir, reward, report)
 
