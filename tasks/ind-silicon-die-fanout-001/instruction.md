@@ -33,7 +33,7 @@ For **each** queried net (`N01`–`N08`), trace its entire electrically connecte
 - **Report (Driven Enhancement-Mode Transistor Gate)**: Every location where the traced net's **polysilicon strip** crosses completely over a **foreign active-silicon diffusion island**, creating a distinct recessed **channel slot/gap** in `*_substrate.jpg` that cleanly splits the diffusion island into two disconnected Source/Drain regions on opposite sides of the polysilicon gate (with no buried-contact pit connecting the gate polysilicon directly to either adjacent diffusion region).
 - **Do NOT Report**:
   1. **Buried contacts** — small dark square contact pits directly tying the net's own polysilicon strip to its own diffusion region.
-  2. **Depletion-mode pull-up loads** — where the net's polysilicon is shorted directly to its own diffusion via an immediately adjacent buried-contact pit and bridges to a power supply rail across a continuous, unslotted depletion-implanted diffusion neck rather than creating a clean split-diffusion enhancement channel.
+  2. **Depletion-mode pull-up loads** — where the net's polysilicon is shorted directly to one of the load's own diffusion terminals via an immediately adjacent buried-contact pit (rather than crossing a foreign diffusion island with no buried-contact short); note that depletion pull-up channels can also appear slotted in `*_substrate.jpg`, so the adjacent buried-contact self-shorting rule governs.
   3. **Source/Drain (driving or pass) transistors** — where the net's *diffusion* is crossed by a *different* net's polysilicon gate.
   4. **Metal-to-polysilicon / metal-to-diffusion contact vias**, or **`M1` metal overpasses** that cross polysilicon without a contact via.
 
